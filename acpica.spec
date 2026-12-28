@@ -2,7 +2,7 @@
 
 Summary:	A set of tools to display and debug your BIOS ACPI tables
 Name:		acpica
-Version:	20260930
+Version:	20261217
 Release:	1
 # 20260930: BSD-3-Clause OR GPL-2.0-only
 License:	BSD-3-Clause OR GPL-2.0-only
